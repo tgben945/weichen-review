@@ -1,1 +1,1 @@
-https://patches-starsmerchant-campaigns-temporarily.trycloudflare.com/fwtxkqn6DKY_uyWs-ajY2Wuv/
+https://api.trycloudflare.com/fwtxkqn6DKY_uyWs-ajY2Wuv/
