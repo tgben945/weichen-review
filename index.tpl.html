@@ -14,8 +14,7 @@ button{width:100%;font-size:17px;font-weight:800;padding:11px;border:0;border-ra
 <input id="u" name="username" placeholder="帳號" autocomplete="username" autocapitalize="none" required>
 <input id="p" name="password" type="password" placeholder="密碼" autocomplete="current-password" required>
 <button id="b">登入</button>
-<div class="alt">第一次來？<a id="r" href="#">註冊帳號</a></div>
-<p class="n">💌 親愛的顧問、威辰</p></form>
+<div class="alt">第一次來？<a id="r" href="#">註冊帳號</a></div></form>
 <script>
 var FB="__U__",K="dgk",h=location.hash.slice(1),U=null;
 function base(){return U?Promise.resolve(U):fetch("u.txt?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.text()}).then(function(u){u=u.trim();return U=/^https:/.test(u)?u:FB}).catch(function(){return U=FB})}
