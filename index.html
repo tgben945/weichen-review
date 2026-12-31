@@ -14,13 +14,13 @@ button{width:100%;font-size:17px;font-weight:800;padding:11px;border:0;border-ra
 <input id="u" name="username" placeholder="帳號" autocomplete="username" autocapitalize="none" required>
 <input id="p" name="password" type="password" placeholder="密碼" autocomplete="current-password" required>
 <button id="b">登入</button>
-<div class="alt">第一次來？<a id="r" href="#">註冊帳號</a></div></form>
+<div class="alt"><a id="g" href="#">忘記密碼</a></div><div class="alt">第一次來？<a id="r" href="#">註冊帳號</a></div></form>
 <script>
-var FB="https://track-boolean-carpet-advance.trycloudflare.com/fwtxkqn6DKY_uyWs-ajY2Wuv/",K="dgk",h=location.hash.slice(1),U=null;
+var FB="https://creator-participate-gave-montana.trycloudflare.com/fwtxkqn6DKY_uyWs-ajY2Wuv/",K="dgk",h=location.hash.slice(1),U=null;
 function base(){return U?Promise.resolve(U):fetch("u.txt?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.text()}).then(function(u){u=u.trim();return U=/^https:/.test(u)?u:FB}).catch(function(){return U=FB})}
 function auto(k,n){base().then(function(u){location.replace(u+"_auto#"+encodeURIComponent(JSON.stringify({k:k,n:n||""})))})}
 function form(msg,nx){document.getElementById("w").style.display="none";var f=document.getElementById("f");f.style.display="block";document.getElementById("m").textContent=msg||"";
- base().then(function(u){document.getElementById("r").href=u+"_register"});
+ base().then(function(u){document.getElementById("r").href=u+"_register";document.getElementById("g").href=u+"_forgot"});
  f.onsubmit=function(e){e.preventDefault();var b=document.getElementById("b");b.disabled=true;b.textContent="登入中…";
   base().then(function(u){return fetch(u+"_api/login",{method:"POST",body:JSON.stringify({u:document.getElementById("u").value,pw:document.getElementById("p").value})})})
   .then(function(r){return r.json()}).then(function(d){if(d.ok){localStorage.setItem(K,d.k);auto(d.k,nx)}else{document.getElementById("m").textContent=d.msg||"登入失敗";b.disabled=false;b.textContent="登入"}})
@@ -32,4 +32,4 @@ else if(h.indexOf("_login")==0){var nx=q(h,"next");if(q(h,"bad")){localStorage.r
 else{var m=h.match(/^(.*\/)([^\/]+\.(mp4|mov|m4v))$/i),t=m?m[1]+"#play="+m[2]:h,k=localStorage.getItem(K);
  if(k)auto(k,t);else base().then(function(u){location.replace(u+t)})}
 </script>
-<noscript><a href="https://track-boolean-carpet-advance.trycloudflare.com/fwtxkqn6DKY_uyWs-ajY2Wuv/">打開審片站</a></noscript></body></html>
+<noscript><a href="https://creator-participate-gave-montana.trycloudflare.com/fwtxkqn6DKY_uyWs-ajY2Wuv/">打開審片站</a></noscript></body></html>
